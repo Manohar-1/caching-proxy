@@ -76,13 +76,13 @@ pip install -e .
 Start the proxy:
 
 ```bash
-caching-proxy --origin https://jsonplaceholder.typicode.com
+caching-proxy --origin https://dummyjson.com
 ```
 
 Specify a custom port:
 
 ```bash
-caching-proxy --origin https://jsonplaceholder.typicode.com --port 8080
+caching-proxy --origin https://dummyjson.com --port 8080
 ```
 
 Clear the cache:
