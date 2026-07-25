@@ -147,26 +147,15 @@ This project can be extended with several production-ready features:
 
 - ⏳ Cache expiration (TTL)
 - 🔐 HTTPS support
-- 🧵 Multi-threaded request handling
-- 🗄 Redis or Memcached integration
-- 📊 Cache statistics endpoint
 - 📈 Logging using Python's `logging` module
 - 📦 LRU (Least Recently Used) cache eviction
 - 🔄 Support for POST, PUT, PATCH, and DELETE requests
-- 🌍 Custom request headers and query parameter forwarding
-- 🚫 Cache exclusion rules for selected endpoints
 - 📁 Configurable cache file location
 - ⚙️ Configuration using environment variables
 - 🧪 Unit and integration tests using `pytest`
-- 🐳 Docker support
-- ☁️ Deployment using Docker Compose
-- 📄 API documentation with Swagger/OpenAPI
-- 🔑 Basic authentication or API key support
-- 📉 Performance benchmarking
-- 📦 CI/CD pipeline using GitHub Actions
 
 ---
 
 ## 📜 License
 
-This project is open-source and available for learning, experimentation, and personal use.
+Thanks to roadmap.sh, I sticked to the roadmap for python given by it, learned all things and built this project. Here is the project URL : https://roadmap.sh/projects/caching-server
